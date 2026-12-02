@@ -3,7 +3,7 @@
 class TelepresenceOss < Formula
   desc "Local dev environment attached to a remote Kubernetes cluster"
   homepage "https://telepresence.io"
-  version "2.34.0"
+  version "2.34.1"
 
   BASE_URL = "https://github.com/telepresenceio/telepresence/releases/download"
   ARCH = Hardware::CPU.arm? ? "arm64" : "amd64"
@@ -12,10 +12,10 @@ class TelepresenceOss < Formula
 
   url "#{BASE_URL}/v#{version}/#{PACKAGE_NAME}"
 
-  sha256 "f6c2475ebf0e1362ca1e9fc65e617b2008242045085b0f4940b16dce26115370" if OS.mac? && Hardware::CPU.intel?
-  sha256 "088556778ae0b30ed0a8e5823f8975099183eb58c30394b268480cd6cbfc52d6" if OS.mac? && Hardware::CPU.arm?
-  sha256 "d916000a78772fe0fa097c34b8f1f97c796e3d0a628b4d7bc1192c1dc1a72f21" if OS.linux? && Hardware::CPU.intel?
-  sha256 "cef2e1232ab71be9d81898984bc48b3da8c332975568ed7bf6d368098f302c42" if OS.linux? && Hardware::CPU.arm?
+  sha256 "1181a7bebe56d651a064af1cff2048d31a733e4d31457ebaaa1a61f5bb65bd71" if OS.mac? && Hardware::CPU.intel?
+  sha256 "d5c1c22065d7ea189b3d2b4016aeea5f6a45daa597672c4708e31bb415b06933" if OS.mac? && Hardware::CPU.arm?
+  sha256 "e5b893bda2387a654e0658400483744b064e3bdd80d8053ca6034511945a3868" if OS.linux? && Hardware::CPU.intel?
+  sha256 "54462fde066cff7faaeb14c170a18a82210cd7763baab044ed7ad0c6f5b0455c" if OS.linux? && Hardware::CPU.arm?
 
   conflicts_with "telepresence"
 
