@@ -17,8 +17,6 @@ class TelepresenceOss < Formula
   sha256 "e5b893bda2387a654e0658400483744b064e3bdd80d8053ca6034511945a3868" if OS.linux? && Hardware::CPU.intel?
   sha256 "54462fde066cff7faaeb14c170a18a82210cd7763baab044ed7ad0c6f5b0455c" if OS.linux? && Hardware::CPU.arm?
 
-  conflicts_with "telepresence"
-
   def install
       bin.install "#{PACKAGE_NAME}" => "telepresence"
   end
